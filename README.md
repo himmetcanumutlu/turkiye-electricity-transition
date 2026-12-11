@@ -2,7 +2,7 @@
 
 An analysis of how Türkiye's electricity generation mix changed between 2015 and 2025, and which source fills the gap when hydropower output drops in dry years.
 
-This repository contains my individual capstone project for the **S4IF (Skills for an Inclusive Future) Green and Digital Skills Training Programme** (9 November – 4 December 2026), a joint initiative of EBRD and UNDP ICPSD. I completed the programme and received a Certificate of Participation. The full report is in Turkish; this README summarises it in English.
+This repository contains my individual capstone project for the **S4IF (Skills for an Inclusive Future) Green and Digital Skills Training Programme** (9 November – 4 December 2026), a joint initiative of EBRD and UNDP ICPSD in collaboration with Enerjisa Enerji. I completed the programme and received a Certificate of Participation. The full report is in Turkish; this README summarises it in English.
 
 ![Figure 1](figures/fig1_generation_shares.png)
 
